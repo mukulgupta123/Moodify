@@ -1,0 +1,2 @@
+import { Link } from "react-router-dom";
+export default function NotFound(){return <div className="grid min-h-screen place-items-center bg-zinc-950 px-5 text-center"><div><div className="text-7xl font-black text-purple-300">404</div><h1 className="mt-4 text-2xl font-bold">This vibe doesn't exist.</h1><Link to="/" className="mt-6 inline-block rounded-xl bg-purple-500 px-5 py-3 font-semibold">Back to Moodify</Link></div></div>}
